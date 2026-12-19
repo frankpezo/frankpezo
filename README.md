@@ -54,4 +54,5 @@ bases de datos, automatización de procesos y arquitectura de sistemas.
 
 ## Connect
 
-[Portfolio](URL_PORTAFOLIO) · [LinkedIn](URL_LINKEDIN)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-20232A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frank-pezo-g%C3%B3mez-1078711b6/)
