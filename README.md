@@ -13,16 +13,14 @@ bases de datos, automatización de procesos y arquitectura de sistemas.
 
 ![Java](https://img.shields.io/badge/Java-20232A?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-20232A?style=flat-square&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-20232A?style=flat-square&logo=javascript)
 ![PHP](https://img.shields.io/badge/PHP-20232A?style=flat-square&logo=php)
 ![C](https://img.shields.io/badge/C-20232A?style=flat-square&logo=c)
 ![SQL](https://img.shields.io/badge/SQL-20232A?style=flat-square)
 
-**Frameworks & Runtime**
+**Frameworks**
 
 ![Laravel](https://img.shields.io/badge/Laravel-20232A?style=flat-square&logo=laravel)
-![Node.js](https://img.shields.io/badge/Node.js-20232A?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-20232A?style=flat-square&logo=express)
+![Vue.js](https://img.shields.io/badge/Vue.js-20232A?style=flat-square&logo=vuedotjs)
 
 **Databases**
 
